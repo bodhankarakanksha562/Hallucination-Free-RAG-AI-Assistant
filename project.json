@@ -1,0 +1,46 @@
+{
+  "name": "hallucination-free-rag-assistant",
+  "version": "1.0.0",
+  "description": "Hallucination-Free RAG AI Assistant that grounds responses in retrieved documents",
+  "author": "Your Name",
+  "license": "MIT",
+  "python_version": "3.8+",
+  "project_type": "AI/ML",
+  "keywords": [
+    "RAG",
+    "retrieval-augmented-generation",
+    "LLM",
+    "hallucination-prevention",
+    "question-answering",
+    "information-retrieval",
+    "chatbot",
+    "embeddings",
+    "vector-search"
+  ],
+  "features": [
+    "Document retrieval using vector embeddings",
+    "Hallucination prevention mechanisms",
+    "Source citation for all responses",
+    "Confidence scoring for answers",
+    "REST API for easy integration",
+    "Interactive CLI interface",
+    "Batch processing capabilities",
+    "Support for TXT and PDF documents"
+  ],
+  "dependencies": {
+    "langchain": "For LLM orchestration",
+    "openai": "For GPT API access",
+    "chromadb": "For vector database",
+    "sentence-transformers": "For embeddings",
+    "flask": "For REST API",
+    "python-dotenv": "For environment configuration"
+  },
+  "api_endpoints": {
+    "GET /health": "Health check",
+    "GET /info": "Assistant information",
+    "POST /ask": "Answer single question",
+    "POST /batch-ask": "Answer multiple questions",
+    "POST /load-documents": "Load documents from directory",
+    "POST /clear-collection": "Clear document collection"
+  }
+}
