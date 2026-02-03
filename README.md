@@ -303,4 +303,4 @@ For issues, questions, or suggestions:
 
 ---
 
-**Built with** 🤖 to make AI assistants more reliable and trustworthy.
+
